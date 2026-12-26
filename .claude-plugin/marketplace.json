@@ -1,0 +1,12 @@
+{
+  "name": "kuramba",
+  "description": "Diagnostic skill to identify AI flow problems, based on read logs and instructions. By Kuramba",
+  "owner": { "name": "Kuramba" },
+  "plugins": [
+    {
+      "name": "retro-loop",
+      "source": "./",
+      "description": "Finds what is wrong with a project's AI instructions, and with how the AI works in it, from your own Claude Code logs."
+    }
+  ]
+}

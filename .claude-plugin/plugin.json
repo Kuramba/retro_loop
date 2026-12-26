@@ -1,0 +1,10 @@
+{
+  "name": "retro-loop",
+  "description": "Finds what is wrong with a project's AI instructions, and with how the AI works in it, from your own Claude Code logs.",
+  "version": "0.6.1",
+  "author": { "name": "Kuramba" },
+  "homepage": "https://github.com/Kuramba/retro_loop",
+  "repository": "https://github.com/Kuramba/retro_loop",
+  "license": "MIT",
+  "keywords": ["instructions", "logs", "review", "rules", "retrospective"]
+}
